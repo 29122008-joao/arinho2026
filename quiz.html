@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agrinho Quiz - Uma Aventura no Campo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <h1>🌾 Jornada Agrinho: Conexão Verde</h1>
+            <p>Ajuda o Alex a transformar a fazenda dos avós num modelo de sustentabilidade!</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="quiz-container">
+            <div class="progresso">
+                <p>📍 Capítulo <span id="numero-pergunta">1</span> de 10</p>
+                <p>Pontos de Impacto: <span id="pontuacao-atual">0</span></p>
+            </div>
+
+            <div id="caixa-historia" style="background: #e3f2fd; padding: 15px; border-left: 5px solid #2196f3; border-radius: 4px; margin-bottom: 20px; font-style: italic; color: #0d47a1;">
+                A carregar introdução do capítulo...
+            </div>
+
+            <div id="caixa-pergunta">
+                <h2 id="texto-pergunta">A carregar desafio...</h2>
+                <div id="opcoes-resposta" class="opcoes-container">
+                    </div>
+            </div>
+
+            <div id="caixa-feedback" class="resultado-escondido" style="background: #fff; padding: 20px; border-radius: 8px; border: 2px solid #ccc; margin-top: 20px;">
+                <h3 id="titulo-feedback">Resultado</h3>
+                <p id="texto-feedback-resposta" style="font-weight: bold; margin: 10px 0;"></p>
+                <p id="texto-explicacao"></p>
+                <button id="btn-proxima" onclick="proximaPergunta()" style="margin-top: 15px; background-color: #2196f3; color: white; padding: 10px 20px; border: none; border-radius: 4px; cursor: pointer;">Avançar na História ➡️</button>
+            </div>
+
+            <div id="tela-final" class="resultado-escondido">
+                <h2>🎉 Missão Cumprida!</h2>
+                <p>Com a tua ajuda, o Alex transformou a fazenda dos avós numa referência regional de Sustentabilidade, Empreendedorismo e Cidadania!</p>
+                <p class="pontuacao-final">A tua pontuação final de impacto foi: <span id="pontos-finais">0</span> pontos.</p>
+                <a href="index.html" class="btn-jogar">Voltar para a Página Inicial</a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Projeto Agrinho - Aprendizagem por Storytelling.</p>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        // Dispara o jogo assim que a estrutura do HTML estiver pronta
+        window.onload = function() {
+            if(typeof iniciarQuiz === "function") {
+                iniciarQuiz();
+            }
+        };
+    </script>
+</body>
+</html>
