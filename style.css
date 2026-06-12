@@ -1,0 +1,296 @@
+/* --- TEMA FUTURISTA / CYBER-SUSTENTÁVEL --- */
+:root {
+    --bg-dark: #0a0f12;
+    --panel-bg: rgba(16, 25, 32, 0.7);
+    --neon-green: #00ff66;
+    --neon-cyan: #00f3ff;
+    --neon-magenta: #ff0077;
+    --neon-yellow: #ffea00;
+    --text-white: #e3edf5;
+    --border-color: rgba(0, 243, 255, 0.2);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--bg-dark);
+    background-image: 
+        radial-gradient(at 0% 0%, rgba(0, 255, 102, 0.05) 0px, transparent 50%),
+        radial-gradient(at 100% 100%, rgba(0, 243, 255, 0.05) 0px, transparent 50%);
+    color: var(--text-white);
+    line-height: 1.6;
+}
+
+.neon-line {
+    height: 4px;
+    background: linear-gradient(90deg, var(--neon-green), var(--neon-cyan), var(--neon-magenta));
+    box-shadow: 0 0 15px rgba(0, 255, 102, 0.6);
+}
+
+header {
+    background: rgba(10, 15, 18, 0.85);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--border-color);
+    padding: 1.5rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-weight: 800;
+    letter-spacing: 2px;
+    color: var(--neon-green);
+    text-shadow: 0 0 10px rgba(0, 255, 102, 0.3);
+}
+
+.logo span {
+    color: var(--neon-cyan);
+}
+
+nav a {
+    color: var(--text-white);
+    text-decoration: none;
+    margin-left: 25px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    transition: color 0.3s, text-shadow 0.3s;
+}
+
+nav a:hover {
+    color: var(--neon-cyan);
+    text-shadow: 0 0 8px var(--neon-cyan);
+}
+
+.container {
+    max-width: 1200px;
+    margin: 3rem auto;
+    padding: 0 1.5rem;
+}
+
+/* Banner de Entrada */
+.hero-section {
+    background: var(--panel-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 16px;
+    padding: 4rem 2rem;
+    text-align: center;
+    box-shadow: 0 8px 32px rgba(0, 243, 255, 0.05);
+    margin-bottom: 4rem;
+    backdrop-filter: blur(8px);
+}
+
+.hero-section h2 {
+    font-size: 2.5rem;
+    color: #fff;
+    margin-bottom: 1rem;
+    background: linear-gradient(135deg, #fff 30%, var(--neon-cyan));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.hero-section p {
+    max-width: 800px;
+    margin: 0 auto;
+    color: #a3b8cc;
+    font-size: 1.1rem;
+}
+
+/* Seção de Serviços */
+.section-title {
+    font-size: 1.8rem;
+    margin-bottom: 2rem;
+    color: #fff;
+    border-left: 4px solid var(--neon-green);
+    padding-left: 15px;
+}
+
+.grid-services {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    margin-bottom: 4rem;
+}
+
+.card {
+    background: var(--panel-bg);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    border-radius: 12px;
+    padding: 2rem;
+    transition: transform 0.3s, border-color 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    border-color: var(--neon-green);
+    box-shadow: 0 0 15px rgba(0, 255, 102, 0.1);
+}
+
+.card-icon {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+.card h4 {
+    font-size: 1.25rem;
+    color: #fff;
+    margin-bottom: 0.5rem;
+}
+
+.card p {
+    color: #94a9ba;
+    font-size: 0.95rem;
+}
+
+/* Painel de Telemetria em Tempo Real */
+.panel-telemetry {
+    background: var(--panel-bg);
+    border: 1px solid var(--border-color);
+    box-shadow: 0 0 20px rgba(0, 243, 255, 0.1);
+    border-radius: 16px;
+    padding: 2.5rem;
+    margin-bottom: 4rem;
+}
+
+.panel-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    padding-bottom: 1rem;
+    margin-bottom: 2rem;
+}
+
+.panel-header h3 {
+    color: #fff;
+}
+
+.live-pulse {
+    background: rgba(0, 255, 102, 0.15);
+    color: var(--neon-green);
+    border: 1px solid var(--neon-green);
+    padding: 4px 14px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    animation: glow 2s infinite alternate;
+}
+
+@keyframes glow {
+    from { box-shadow: 0 0 5px var(--neon-green); }
+    to { box-shadow: 0 0 15px var(--neon-green); }
+}
+
+.metrics-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+}
+
+.metric-box {
+    background: rgba(0, 0, 0, 0.3);
+    border-radius: 10px;
+    padding: 1.5rem;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.metric-box h5 {
+    color: #7d93a6;
+    text-transform: uppercase;
+    font-size: 0.8rem;
+    letter-spacing: 1px;
+}
+
+.metric-value {
+    font-size: 2.5rem;
+    font-weight: 800;
+    color: var(--neon-cyan);
+    margin: 10px 0;
+    font-family: monospace;
+}
+
+.metric-trend {
+    font-size: 0.85rem;
+    color: var(--neon-green);
+    font-weight: 600;
+}
+.metric-trend.neon-blue { color: var(--neon-cyan); }
+
+/* TABELA COM CORES SUPER CHAMATIVAS (NEON / HIGH CONTRAST) */
+.table-section {
+    background: var(--panel-bg);
+    border: 1px solid rgba(255,255,255,0.05);
+    border-radius: 16px;
+    padding: 2.5rem;
+}
+
+.table-responsive {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0 10px; /* Cria o espaçamento entre as linhas */
+    margin-top: 1.5rem;
+}
+
+th {
+    background-color: #121c24;
+    color: #fff;
+    font-weight: 700;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    letter-spacing: 1px;
+    padding: 18px;
+    border-bottom: 2px solid var(--neon-cyan);
+}
+
+th:first-child { border-radius: 6px 0 0 6px; }
+th:last-child { border-radius: 0 6px 6px 0; }
+
+td {
+    background-color: rgba(255, 255, 255, 0.02);
+    padding: 18px;
+    font-size: 0.95rem;
+    border-top: 1px solid rgba(255,255,255,0.05);
+    border-bottom: 1px solid rgba(255,255,255,0.05);
+}
+
+td:first-child { 
+    border-left: 4px solid transparent;
+    border-radius: 6px 0 0 6px;
+    font-weight: 700;
+}
+td:last-child { border-radius: 0 6px 6px 0; }
+
+/* Cores Chamativas de Destaque para as Linhas */
+.highlight-cyan { border-left-color: var(--neon-cyan) !important; color: var(--neon-cyan); text-shadow: 0 0 5px rgba(0, 243, 255, 0.2); }
+.highlight-green { border-left-color: var(--neon-green) !important; color: var(--neon-green); text-shadow: 0 0 5px rgba(0, 255, 102, 0.2); }
+.highlight-magenta { border-left-color: var(--neon-magenta) !important; color: var(--neon-magenta); text-shadow: 0 0 5px rgba(255, 0, 119, 0.2); }
+.highlight-yellow { border-left-color: var(--neon-yellow) !important; color: var(--neon-yellow); text-shadow: 0 0 5px rgba(255, 234, 0, 0.2); }
+
+tr:hover td {
+    background-color: rgba(255, 255, 255, 0.05);
+}
+
+.text-center { text-align: center; }
+
+footer {
+    text-align: center;
+    padding: 3rem;
+    color: #63788a;
+    font-size: 0.9rem;
+    border-top: 1px solid rgba(255,255,255,0.05);
+    margin-top: 5rem;
+}
